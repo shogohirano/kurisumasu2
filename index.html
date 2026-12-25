@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christmas Date Invitation — 2026.12.26</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: 結婚式の招待状のような明朝体と筆記体 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F2',
+            champagne: '#C5A059',
+            champagneLight: '#DFC99B',
+            champagneDark: '#9A7835',
+            charcoal: '#2C2A29',
+            forest: '#1E352F',
+            burgundy: '#5C2228',
+            warmGray: '#6E665E'
+          },
+          fontFamily: {
+            serif: ['"Shippori Mincho"', 'serif'],
+            display: ['"Cormorant Garamond"', 'serif'],
+            script: ['"Great Vibes"', 'cursive']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* 背景に繊細な紙の質感と淡いグラデーション */
+    body {
+      background-color: #F3EFE6;
+      background-image:
+        radial-gradient(at 0% 0%, rgba(197, 160, 89, 0.08) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(30, 53, 47, 0.07) 0px, transparent 50%);
+      color: #2C2A29;
+      font-family: 'Shippori Mincho', serif;
+    }
+
+    /* 招待状カードの二重ゴールドフレーム */
+    .invitation-frame {
+      position: relative;
+      background-color: #FAF7F2;
+      box-shadow: 0 20px 50px rgba(44, 42, 41, 0.12), 0 4px 12px rgba(44, 42, 41, 0.06);
+      border: 1px solid #DFC99B;
+    }
+    .invitation-frame::before {
+      content: '';
+      position: absolute;
+      inset: 10px;
+      border: 1px solid #C5A059;
+      pointer-events: none;
+    }
+
+    /* 選択カードのトランジション */
+    .option-card {
+      transition: all 0.25s ease;
+      border: 1px solid #E5DEC9;
+      background: #FFFFFF;
+    }
+    .option-card:hover {
+      border-color: #C5A059;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(197, 160, 89, 0.12);
+    }
+    .option-card.selected {
+      border: 1.5px solid #9A7835;
+      background: linear-gradient(135deg, #FFFDF9 0%, #FAF3E3 100%);
+      box-shadow: 0 8px 24px rgba(154, 120, 53, 0.18);
+    }
+
+    /* 装飾的な区切り線 */
+    .gold-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      color: #C5A059;
+    }
+    .gold-divider::before,
+    .gold-divider::after {
+      content: '';
+      height: 1px;
+      flex: 1;
+      max-width: 120px;
+      background: linear-gradient(90deg, transparent, #C5A059, transparent);
+    }
+
+    /* フェードインアニメーション */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in {
+      animation: fadeInUp 0.6s ease forwards;
+    }
+
+    /* 印刷用スタイル */
+    @media print {
+      body { background: #FFFFFF; }
+      .no-print { display: none !important; }
+      .invitation-frame { box-shadow: none; border: 1px solid #C5A059; }
+    }
+  </style>
+</head>
+<body class="min-h-screen py-6 px-3 sm:px-6 lg:px-8 antialiased">
+
+  <!-- トースト通知用（alertの代わり） -->
+  <div id="toast" class="fixed top-5 left-1/2 -translate-x-1/2 z-50 hidden bg-forest text-ivory px-6 py-3 rounded-full shadow-xl border border-champagne text-sm tracking-wider transition-all duration-300">
+    メッセージをコピーしました
+  </div>
+
+  <main class="max-w-4xl mx-auto">
+    <!-- ヘッダー（招待状の表紙） -->
+    <header class="invitation-frame rounded-sm px-6 py-12 sm:px-14 sm:py-16 text-center mb-10 fade-in">
+      <!-- 上部の繊細なSVGオーナメント -->
+      <div class="flex justify-center mb-4 text-champagne">
+        <svg class="w-16 h-8" viewBox="0 0 100 40" fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M10 20 Q 30 5, 50 20 Q 70 35, 90 20" stroke-opacity="0.7"/>
+          <path d="M10 20 Q 30 35, 50 20 Q 70 5, 90 20" stroke-opacity="0.4"/>
+          <circle cx="50" cy="20" r="3" fill="currentColor"/>
+          <path d="M50 8 L50 32" stroke-opacity="0.5"/>
+        </svg>
+      </div>
+
+      <p class="font-display tracking-[0.28em] text-xs sm:text-sm text-champagneDark uppercase mb-3">
+        A Day-Late Christmas Date
+      </p>
+      <h1 class="font-script text-4xl sm:text-6xl text-charcoal mb-3 tracking-wide">
+        Special Invitation
+      </h1>
+      <div class="gold-divider my-5">
+        <span class="font-display text-sm tracking-widest">2026 . 12 . 26 . Sat</span>
+      </div>
+      <p class="text-sm sm:text-base text-warmGray leading-relaxed max-w-xl mx-auto">
+        少し落ち着いた12月26日だからこそ楽しめる、<br class="hidden sm:inline" />
+        ふたりだけの特別なクリスマスデートプラン。<br />
+        ご希望の選択肢を選んで、当日の招待状（しおり）を完成させましょう。
+      </p>
+      <div class="mt-6 flex flex-wrap justify-center gap-3 text-xs tracking-wider text-champagneDark">
+        <span class="px-3 py-1 border border-champagneLight rounded-full bg-white/70">ご予算目安：お二人で ¥15,000〜¥20,000</span>
+        <span class="px-3 py-1 border border-champagneLight rounded-full bg-white/70">移動：自家用車ドライブ</span>
+      </div>
+    </header>
+
+    <!-- 選択セクション群 -->
+    <div class="space-y-10 no-print">
+
+      <!-- STEP 1: エリア選択 -->
+      <section class="invitation-frame rounded-sm p-6 sm:p-10">
+        <div class="text-center mb-8">
+          <p class="font-display text-xs tracking-[0.25em] text-champagneDark uppercase">Chapter I</p>
+          <h2 class="text-xl sm:text-2xl font-medium text-charcoal mt-1">舞台となるエリアを選ぶ</h2>
+          <p class="text-xs sm:text-sm text-warmGray mt-2">
+            ※熊本をお選びの場合、鹿児島からのドライブ移動を考慮し「11:00集合」でプランを作成します。
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5" id="area-options">
+          <!-- JSで描画 -->
+        </div>
+      </section>
+
+      <!-- STEP 2: 昼の過ごし方 -->
+      <section class="invitation-frame rounded-sm p-6 sm:p-10">
+        <div class="text-center mb-8">
+          <p class="font-display text-xs tracking-[0.25em] text-champagneDark uppercase">Chapter II</p>
+          <h2 class="text-xl sm:text-2xl font-medium text-charcoal mt-1">昼間の過ごし方</h2>
+          <p class="text-xs sm:text-sm text-warmGray mt-2">ふたりで相談しながら決められる、日中のプランをお選びください。</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" id="daytime-options">
+          <!-- JSで描画 -->
+        </div>
+      </section>
+
+      <!-- STEP 3: プレゼント交換の演出 -->
+      <section class="invitation-frame rounded-sm p-6 sm:p-10">
+        <div class="text-center mb-8">
+          <p class="font-display text-xs tracking-[0.25em] text-champagneDark uppercase">Chapter III</p>
+          <h2 class="text-xl sm:text-2xl font-medium text-charcoal mt-1">プレゼント交換の演出</h2>
+          <p class="text-xs sm:text-sm text-warmGray mt-2">一日のハイライトとなる、特別な瞬間をどう演出するか選びましょう。</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4" id="gift-options">
+          <!-- JSで描画 -->
+        </div>
+      </section>
+
+      <!-- STEP 4: ディナー候補 -->
+      <section class="invitation-frame rounded-sm p-6 sm:p-10">
+        <div class="text-center mb-8">
+          <p class="font-display text-xs tracking-[0.25em] text-champagneDark uppercase">Chapter IV</p>
+          <h2 class="text-xl sm:text-2xl font-medium text-charcoal mt-1">特別なクリスマスディナー</h2>
+          <p class="text-xs sm:text-sm text-warmGray mt-2">選択中のエリアに合わせたおすすめレストラン候補です。</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="dinner-options">
+          <!-- JSで描画 -->
+        </div>
+      </section>
+
+      <!-- STEP 5: 夜のイルミネーション・イベント -->
+      <section class="invitation-frame rounded-sm p-6 sm:p-10">
+        <div class="text-center mb-8">
+          <p class="font-display text-xs tracking-[0.25em] text-champagneDark uppercase">Chapter V</p>
+          <h2 class="text-xl sm:text-2xl font-medium text-charcoal mt-1">夜を彩るイルミネーション</h2>
+          <p class="text-xs sm:text-sm text-warmGray mt-2">12月26日だからこそ楽しめるスポットをお選びください。</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5" id="night-options">
+          <!-- JSで描画 -->
+        </div>
+      </section>
+
+      <!-- 生成ボタン -->
+      <div class="text-center py-4">
+        <button onclick="scrollToInvitation()" class="inline-flex items-center gap-3 bg-forest hover:bg-burgundy text-ivory px-10 py-4 rounded-sm border border-champagne shadow-lg transition-all duration-300 tracking-widest text-sm sm:text-base">
+          <span>完成した招待状を見る</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 完成した招待状（しおり）プレビュー -->
+    <section id="final-invitation" class="invitation-frame rounded-sm px-6 py-12 sm:px-14 sm:py-16 mt-12">
+      <div class="text-center mb-10">
+        <p class="font-display tracking-[0.3em] text-xs text-champagneDark uppercase mb-2">Our Christmas Itinerary</p>
+        <h2 class="font-script text-4xl sm:text-5xl text-charcoal mb-2">Wedding-Style Date Card</h2>
+        <div class="gold-divider my-4">
+          <span class="font-display text-sm tracking-widest" id="summary-area-badge">Kagoshima</span>
+        </div>
+        <p class="text-xs sm:text-sm text-warmGray mt-2" id="summary-subtitle">
+          2026年12月26日（土） 10:30 集合 ／ 自家用車ドライブ
+        </p>
+      </div>
+
+      <!-- タイムライン -->
+      <div class="max-w-2xl mx-auto relative">
+        <!-- 縦のゴールドライン -->
+        <div class="absolute left-[74px] sm:left-[88px] top-3 bottom-3 w-px bg-champagneLight"></div>
+        <div id="timeline-container" class="space-y-6">
+          <!-- JSで動的生成 -->
+        </div>
+      </div>
+
+      <!-- 予算目安・メッセージカード -->
+      <div class="mt-12 pt-8 border-t border-champagneLight/70 max-w-2xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-6 text-center sm:text-left">
+        <div class="bg-white/80 p-5 border border-champagneLight/60 rounded-sm">
+          <p class="font-display text-xs tracking-[0.2em] text-champagneDark uppercase mb-1">Estimated Budget</p>
+          <p class="text-lg font-medium text-charcoal" id="summary-budget">約 ¥15,000 〜 ¥19,000</p>
+          <p class="text-xs text-warmGray mt-1">※お二人分・プレゼント代別（ディナー＋カフェ・入園料等の目安）</p>
+        </div>
+        <div class="bg-white/80 p-5 border border-champagneLight/60 rounded-sm">
+          <p class="font-display text-xs tracking-[0.2em] text-champagneDark uppercase mb-1">RSVP & Reminder</p>
+          <p class="text-xs text-charcoal leading-relaxed">
+            12月26日（土）の空席・営業時間・駐車場を事前にお電話でご確認ください。
+          </p>
+        </div>
+      </div>
+
+      <!-- アクションボタン -->
+      <div class="mt-10 flex flex-wrap justify-center gap-4 no-print">
+        <button onclick="copyPlanText()" class="px-6 py-3 bg-white hover:bg-ivory text-charcoal border border-champagne rounded-sm text-sm tracking-wider transition-colors flex items-center gap-2 shadow-sm">
+          <svg class="w-4 h-4 text-champagneDark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+          </svg>
+          LINE用にテキストをコピー
+        </button>
+        <button onclick="window.print()" class="px-6 py-3 bg-forest hover:bg-burgundy text-ivory border border-champagne rounded-sm text-sm tracking-wider transition-colors flex items-center gap-2 shadow-sm">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+          </svg>
+          招待状として印刷 / PDF保存
+        </button>
+      </div>
+    </section>
+
+    <footer class="text-center py-8 text-xs text-warmGray tracking-widest font-display">
+      MAY YOUR 26TH OF DECEMBER BE MERRY & BRIGHT
+    </footer>
+  </main>
+
+  <script>
+    // =========================================================================
+    // データ定義（鹿児島・熊本のプラン候補）
+    // =========================================================================
+    const DATA = {
+      areas: [
+        {
+          id: 'kagoshima',
+          title: '鹿児島エリア',
+          subtitle: 'Kagoshima & Ibusuki',
+          meetingTime: '10:30',
+          desc: '移動の負担を抑えてゆったり過ごすプラン。12月26日限定のレーザーショーや名店ディナーを堪能できます。',
+          badge: '最推し・イベント充実'
+        },
+        {
+          id: 'kumamoto',
+          title: '熊本エリア',
+          subtitle: 'Kumamoto City Drive',
+          meetingTime: '11:00',
+          desc: '鹿児島から自家用車で出発する特別ドライブプラン（11:00集合）。市街地デートとライトアップを楽しめます。',
+          badge: 'ドライブデート'
+        }
+      ],
+      daytime: {
+        kagoshima: [
+          {
+            id: 'k_ibusuki',
+            title: '指宿ドライブ＆散策',
+            timeLabel: '11:30〜16:00',
+            desc: '池田湖や海沿いをドライブし、指宿でランチ・カフェ・足湯などゆったり過ごします。'
+          },
+          {
+            id: 'k_city_movie',
+            title: '映画鑑賞＆ショッピング',
+            timeLabel: '11:30〜16:00',
+            desc: 'アミュプラザ鹿児島周辺でおしゃれなランチと映画、お買い物を楽しむ王道プラン。'
+          },
+          {
+            id: 'k_cafe_aquarium',
+            title: '水族館＆海辺のカフェ',
+            timeLabel: '11:30〜16:00',
+            desc: 'かごしま水族館やウォーターフロントを散策し、落ち着いたカフェでひと休み。'
+          }
+        ],
+        kumamoto: [
+          {
+            id: 'm_castle',
+            title: '熊本城周辺＆上通・下通',
+            timeLabel: '14:00〜16:30',
+            desc: 'ドライブで熊本到着後、ランチをして熊本城やアーケード街をふたりで散策。'
+          },
+          {
+            id: 'm_suizenji',
+            title: '水前寺成趣園＆カフェ',
+            timeLabel: '14:00〜16:30',
+            desc: '風情ある庭園をゆっくりお散歩し、落ち着いたカフェで旅の疲れを癒やします。'
+          },
+          {
+            id: 'm_craft',
+            title: '体験（ペアリング・陶芸）',
+            timeLabel: '14:00〜16:30',
+            desc: 'クリスマスプレゼントとは別に、ふたりで作った思い出を形に残す特別な体験。'
+          }
+        ]
+      },
+      gifts: [
+        {
+          id: 'night_view',
+          title: 'イルミネーションの前で交換',
+          desc: 'キラキラした光や夜景に包まれながら交換し、記念写真も一緒に残すロマンチックな演出。'
+        },
+        {
+          id: 'treasure_hunt',
+          title: 'ヒント出し合いゲーム',
+          desc: '「毎日使える」「寒い日に活躍する」などヒントを出し合って予想し、ワクワク感を高める演出。'
+        },
+        {
+          id: 'letter',
+          title: '小さな手紙（カード）を添えて',
+          desc: '落ち着いたカフェやディナーの後に、感謝の言葉を綴ったカードを添えて渡す王道の演出。'
+        }
+      ],
+      dinners: {
+        kagoshima: [
+          {
+            id: 'nori',
+            name: 'Restaurant Nori',
+            genre: 'フレンチ・新薩摩料理',
+            area: '鹿児島市東千石町（天文館）',
+            time: '18:30〜20:30',
+            price: '約 ¥12,100〜（二人目安）',
+            note: 'コース5,500円〜（サ料別）。照明を落とした映画のワンシーンのような空間で特別感抜群。',
+            phone: '099-248-8587',
+            url: 'https://www.google.com/search?q=Restaurant+Nori+%E9%B9%BF%E5%85%90%E5%B3%B6+%E5%85%AC%E5%BC%8F',
+            img: 'https://placehold.co/600x360/1E352F/DFC99B?text=Restaurant+Nori',
+            tag: 'イチオシ 1位'
+          },
+          {
+            id: 'ciliegio',
+            name: 'TRATTORIA ciliegio',
+            genre: '炭火・イタリアン',
+            area: '鹿児島市武（中央駅近く）',
+            time: '18:30〜20:30',
+            price: '約 ¥11,000〜15,400（二人目安）',
+            note: '通常コース5,500円〜と選びやすく、駐車場ありで車デートにも安心のお店。',
+            phone: '公式ページで確認',
+            url: 'https://www.google.com/search?q=TRATTORIA+ciliegio+%E9%B9%BF%E5%85%90%E5%B3%B6',
+            img: 'https://placehold.co/600x360/5C2228/FAF7F2?text=TRATTORIA+ciliegio',
+            tag: '車でも安心'
+          },
+          {
+            id: 'cipresso',
+            name: 'ristorantino Il Cipresso',
+            genre: '本格イタリアン',
+            area: '鹿児島市東千石町（天文館）',
+            time: '18:30〜20:30',
+            price: '要問い合わせ（予約時確認）',
+            note: 'イタリアのミシュラン一つ星で腕を振るったシェフの、見た目にも美しい本格料理。',
+            phone: '099-222-1713',
+            url: 'https://www.google.com/search?q=Il+Cipresso+%E9%B9%BF%E5%85%90%E5%B3%B6+%E5%85%AC%E5%BC%8F',
+            img: 'https://placehold.co/600x360/2C2A29/C5A059?text=Il+Cipresso',
+            tag: '本格派'
+          }
+        ],
+        kumamoto: [
+          {
+            id: 'ls',
+            name: "Ristorante L's",
+            genre: 'イタリアン',
+            area: '熊本市中央区花畑町',
+            time: '18:00〜20:00',
+            price: '¥11,000〜15,000（二人目安）',
+            note: 'L\'sコース7,500円／PastaBARコース5,500円（1ドリンク付）。気取らない空間で特別な夜を。',
+            phone: '096-223-6403',
+            url: 'https://www.google.com/search?q=Ristorante+Ls+%E7%86%8A%E6%9C%AC+%E5%85%AC%E5%BC%8F',
+            img: 'https://placehold.co/600x360/1E352F/DFC99B?text=Ristorante+L%27s',
+            tag: 'イチオシ 1位'
+          },
+          {
+            id: 'loasis',
+            name: "wine & dish L'oasis",
+            genre: 'フレンチ',
+            area: '熊本市中央区水前寺公園',
+            time: '18:00〜20:00',
+            price: '約 ¥16,000（二人目安）',
+            note: '熊本県産牛フィレ肉を使った8,000円コースが魅力。ディナーをメインにする贅沢プランに。',
+            phone: '公式ページで確認',
+            url: 'https://www.google.com/search?q=wine+dish+Loasis+%E7%86%8A%E6%9C%AC',
+            img: 'https://placehold.co/600x360/5C2228/FAF7F2?text=L%27oasis',
+            tag: '贅沢コース'
+          }
+        ]
+      },
+      nights: {
+        kagoshima: [
+          {
+            id: 'flowerpark',
+            title: 'フラワーパークかごしま',
+            meta: '指宿市 ／ 17:00〜21:00（入園630円）',
+            desc: '【12月26日限定】19:30からレーザーショー開催予定！幻想的な光とショーで最高の締めくくり。',
+            time: '19:30 レーザーショー鑑賞',
+            highlight: true
+          },
+          {
+            id: 'central_arc',
+            title: 'KAGOSHIMA CENTRAL ARC',
+            meta: 'アミュプラザ鹿児島・AMU広場 ／ 17:00〜23:00',
+            desc: '鹿児島中央駅前の大きなイルミネーション。天文館ディナーの後に立ち寄りやすいスポット。',
+            time: '20:45 イルミネーション散策',
+            highlight: false
+          }
+        ],
+        kumamoto: [
+          {
+            id: 'janes',
+            title: 'ジェーンズ邸ライトアップ',
+            meta: '熊本市 ／ 17:00〜21:00（26日は19:00まで開館延長）',
+            desc: '歴史ある洋館が暖かな光に包まれる、クリスマスにぴったりのクラシカルなライトアップ。',
+            time: '17:00 ライトアップ鑑賞',
+            highlight: true
+          },
+          {
+            id: 'minamiku',
+            title: '想いをつなぐイルミネーション',
+            meta: '熊本市南区役所前広場 ／ 17:00〜21:30',
+            desc: '12月26日が最終日！帰り道のドライブがてら立ち寄って、光の余韻を楽しめます。',
+            time: '20:30 最終日のイルミネーション',
+            highlight: false
+          }
+        ]
+      }
+    };
+
+    // 現在の選択状態
+    let state = {
+      area: 'kagoshima',
+      daytime: 'k_ibusuki',
+      gift: 'night_view',
+      dinner: 'nori',
+      night: 'flowerpark'
+    };
+
+    // エリア切り替え時の初期値セット
+    function selectArea(areaId) {
+      state.area = areaId;
+      state.daytime = DATA.daytime[areaId][0].id;
+      state.dinner = DATA.dinners[areaId][0].id;
+      state.night = DATA.nights[areaId][0].id;
+      renderAll();
+    }
+
+    function selectOption(category, id) {
+      state[category] = id;
+      renderAll();
+    }
+
+    // すべての選択肢とタイムラインを描画
+    function renderAll() {
+      renderAreas();
+      renderDaytime();
+      renderGifts();
+      renderDinners();
+      renderNights();
+      renderTimeline();
+    }
+
+    function renderAreas() {
+      const container = document.getElementById('area-options');
+      container.innerHTML = DATA.areas.map(item => `
+        <button type="button" onclick="selectArea('${item.id}')"
+          class="option-card text-left p-6 rounded-sm ${state.area === item.id ? 'selected' : ''}">
+          <div class="flex items-start justify-between gap-2 mb-2">
+            <div>
+              <p class="font-display text-xs tracking-widest text-champagneDark uppercase">${item.subtitle}</p>
+              <h3 class="text-lg font-medium text-charcoal">${item.title}</h3>
+            </div>
+            <span class="text-[11px] px-2.5 py-1 rounded-full border border-champagneLight text-champagneDark bg-white/80 whitespace-nowrap">
+              ${item.badge}
+            </span>
+          </div>
+          <p class="text-xs sm:text-sm text-warmGray leading-relaxed mb-3">${item.desc}</p>
+          <p class="text-xs text-forest font-medium">集合時刻目安：${item.meetingTime}</p>
+        </button>
+      `).join('');
+    }
+
+    function renderDaytime() {
+      const container = document.getElementById('daytime-options');
+      const items = DATA.daytime[state.area];
+      container.innerHTML = items.map(item => `
+        <button type="button" onclick="selectOption('daytime', '${item.id}')"
+          class="option-card text-left p-5 rounded-sm ${state.daytime === item.id ? 'selected' : ''}">
+          <p class="font-display text-xs tracking-wider text-champagneDark mb-1">${item.timeLabel}</p>
+          <h3 class="text-base font-medium text-charcoal mb-2">${item.title}</h3>
+          <p class="text-xs text-warmGray leading-relaxed">${item.desc}</p>
+        </button>
+      `).join('');
+    }
+
+    function renderGifts() {
+      const container = document.getElementById('gift-options');
+      container.innerHTML = DATA.gifts.map(item => `
+        <button type="button" onclick="selectOption('gift', '${item.id}')"
+          class="option-card text-left p-5 rounded-sm ${state.gift === item.id ? 'selected' : ''}">
+          <div class="flex items-center gap-2 mb-2">
+            <span class="text-champagne text-sm">✦</span>
+            <h3 class="text-base font-medium text-charcoal">${item.title}</h3>
+          </div>
+          <p class="text-xs text-warmGray leading-relaxed">${item.desc}</p>
+        </button>
+      `).join('');
+    }
+
+    function renderDinners() {
+      const container = document.getElementById('dinner-options');
+      const items = DATA.dinners[state.area];
+      container.innerHTML = items.map(item => `
+        <div onclick="selectOption('dinner', '${item.id}')"
+          class="option-card cursor-pointer rounded-sm overflow-hidden flex flex-col ${state.dinner === item.id ? 'selected' : ''}">
+          <div class="relative h-44 bg-forest/90 overflow-hidden">
+            <img src="${item.img}" alt="${item.name}"
+              onerror="this.src='https://placehold.co/600x360/2C2A29/DFC99B?text=Dinner+Image'"
+              class="w-full h-full object-cover opacity-90" />
+            <span class="absolute top-3 left-3 text-[11px] px-3 py-1 bg-ivory/95 text-champagneDark border border-champagneLight rounded-full">
+              ${item.tag}
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="text-xs text-champagneDark tracking-wider mb-1">${item.genre} ／ ${item.area}</p>
+              <h3 class="text-lg font-medium text-charcoal mb-2">${item.name}</h3>
+              <p class="text-xs text-warmGray leading-relaxed mb-3">${item.note}</p>
+            </div>
+            <div class="pt-3 border-t border-champagneLight/50 flex items-center justify-between gap-2 text-xs">
+              <span class="font-medium text-forest">${item.price}</span>
+              <a href="${item.url}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()"
+                class="text-champagneDark hover:text-burgundy underline underline-offset-4">
+                公式・写真を見る ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderNights() {
+      const container = document.getElementById('night-options');
+      const items = DATA.nights[state.area];
+      container.innerHTML = items.map(item => `
+        <button type="button" onclick="selectOption('night', '${item.id}')"
+          class="option-card text-left p-6 rounded-sm ${state.night === item.id ? 'selected' : ''}">
+          <div class="flex items-start justify-between gap-2 mb-1">
+            <h3 class="text-base sm:text-lg font-medium text-charcoal">${item.title}</h3>
+            ${item.highlight ? '<span class="text-[10px] px-2 py-0.5 bg-burgundy text-ivory rounded-full whitespace-nowrap">26日限定あり</span>' : ''}
+          </div>
+          <p class="text-xs text-champagneDark mb-2">${item.meta}</p>
+          <p class="text-xs text-warmGray leading-relaxed">${item.desc}</p>
+        </button>
+      `).join('');
+    }
+
+    // タイムラインの動的構築
+    function getSelectedObjects() {
+      const area = DATA.areas.find(a => a.id === state.area);
+      const daytime = DATA.daytime[state.area].find(d => d.id === state.daytime);
+      const gift = DATA.gifts.find(g => g.id === state.gift);
+      const dinner = DATA.dinners[state.area].find(d => d.id === state.dinner);
+      const night = DATA.nights[state.area].find(n => n.id === state.night);
+      return { area, daytime, gift, dinner, night };
+    }
+
+    function buildScheduleItems() {
+      const { area, daytime, gift, dinner, night } = getSelectedObjects();
+
+      if (state.area === 'kumamoto') {
+        return [
+          { time: '11:00', title: '鹿児島で待ち合わせ・出発', desc: '自家用車で熊本へ向かって、楽しいクリスマスのドライブスタート。' },
+          { time: '13:30', title: '熊本市内でランチ', desc: 'ドライブの途中にゆっくり休憩を兼ねて、熊本ならではの美味しいランチを。' },
+          { time: '14:30', title: daytime.title, desc: daytime.desc },
+          { time: '16:30', title: 'プレゼント交換', desc: `【演出】${gift.title} — ${gift.desc}` },
+          { time: '17:00', title: night.id === 'janes' ? night.title : 'イルミネーション・夜の散策', desc: night.desc },
+          { time: '18:00', title: `ディナー：${dinner.name}`, desc: `${dinner.area}。${dinner.note}（${dinner.price}）` },
+          { time: '20:30', title: '帰路へ・お疲れさまでした', desc: '安全運転で鹿児島へ。素敵な一日遅れのクリスマスになりますように。' }
+        ];
+      } else {
+        return [
+          { time: '10:30', title: '待ち合わせ・出発', desc: '自家用車で出発。12月26日だからこそ、混雑を避けてゆったりスタート。' },
+          { time: '11:30', title: daytime.title, desc: daytime.desc },
+          { time: '15:30', title: 'カフェでひと休み', desc: 'あたたかいドリンクとスイーツを囲みながら、一日の思い出をおしゃべり。' },
+          { time: '16:30', title: 'プレゼント交換', desc: `【演出】${gift.title} — ${gift.desc}` },
+          { time: '18:30', title: `ディナー：${dinner.name}`, desc: `${dinner.area}。${dinner.note}（${dinner.price}）` },
+          { time: '20:30', title: night.title, desc: night.desc }
+        ];
+      }
+    }
+
+    function renderTimeline() {
+      const { area, dinner } = getSelectedObjects();
+      document.getElementById('summary-area-badge').textContent = area.subtitle;
+      document.getElementById('summary-subtitle').textContent =
+        `2026年12月26日（土） ${area.meetingTime} 集合 ／ 自家用車ドライブ`;
+      document.getElementById('summary-budget').textContent = dinner.price.includes('要問い合わせ')
+        ? 'お二人で ¥15,000〜¥20,000 目安（お店確認）'
+        : `${dinner.price} ＋ カフェ・入園料等`;
+
+      const items = buildScheduleItems();
+      const container = document.getElementById('timeline-container');
+      container.innerHTML = items.map(item => `
+        <div class="relative flex items-start gap-5 sm:gap-7">
+          <div class="w-[62px] sm:w-[72px] text-right pt-0.5 flex-shrink-0">
+            <span class="font-display text-sm sm:text-base font-semibold text-champagneDark tracking-wider">${item.time}</span>
+          </div>
+          <div class="relative z-10 mt-2 w-2.5 h-2.5 rounded-full bg-ivory border-2 border-champagne flex-shrink-0"></div>
+          <div class="flex-1 pb-2">
+            <h4 class="text-sm sm:text-base font-medium text-charcoal">${item.title}</h4>
+            <p class="text-xs sm:text-sm text-warmGray leading-relaxed mt-1">${item.desc}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function scrollToInvitation() {
+      document.getElementById('final-invitation').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    // クリップボードへコピー（iFrame対応のexecCommandを使用）
+    function copyPlanText() {
+      const { area } = getSelectedObjects();
+      const items = buildScheduleItems();
+      let text = `🎄 2026.12.26 1日遅れのクリスマスデート招待状\n`;
+      text += `【エリア】${area.title}（${area.meetingTime}集合／車）\n`;
+      text += `━━━━━━━━━━━━━━\n`;
+      items.forEach(i => {
+        text += `${i.time}  ${i.title}\n`;
+      });
+      text += `━━━━━━━━━━━━━━\n`;
+      text += `ふたりで素敵な一日にしましょう！`;
+
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast('LINE用にデートプランをコピーしました');
+      } catch (err) {
+        showToast('コピーできませんでした');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2600);
+    }
+
+    // 初期化
+    window.addEventListener('DOMContentLoaded', renderAll);
+  </script>
+</body>
+</html>
